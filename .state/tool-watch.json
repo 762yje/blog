@@ -10,13 +10,13 @@
     "uploaded": false
   },
   "fzf": {
-    "asset": "dsh-fzf-0.75.0-windows-x64.zip",
+    "asset": "dsh-fzf-0.76.0-windows-x64.zip",
     "exe_path": "fzf.exe",
     "repo": "junegunn/fzf",
-    "sha256": "f22925fc85dc63d47f499d3891bbd365e7efaeac7d86ee00c89dd50848f08e95",
-    "size": 2557424,
-    "tag": "v0.75.0",
-    "updated_at": "2026-11-13T12:20:42Z",
+    "sha256": "d4e4f6031ff3c14cf389aeeb59092ce597ebc5b1885baa2ab85bebee7ba756c2",
+    "size": 2632534,
+    "tag": "v0.76.0",
+    "updated_at": "2026-12-14T18:27:26Z",
     "uploaded": false
   },
   "jq": {
